@@ -1,0 +1,8 @@
+name: ColoredCampfires
+version: "${version}"
+main: io.github.k99ts.coloredcampfires.ColoredCampfires
+bootstrapper: io.github.k99ts.coloredcampfires.CampfireBootstrap
+api-version: "26.4"
+author: K99TS
+description: Sixteen animated campfires for Spout
+load: STARTUP

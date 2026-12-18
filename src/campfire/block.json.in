@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:campfire",
+  "spawn_particles": false,
+  "fire_damage": 1,
+  "properties": {
+    "map_color": "minecraft:podzol",
+    "instrument": "minecraft:bass",
+    "sound_type": "minecraft:wood",
+    "destroy_time": 2.0,
+    "explosion_resistance": 2.0,
+    "light_emission": {
+      "lit=true": 15,
+      "lit=false": 0
+    },
+    "can_occlude": false,
+    "ignited_by_lava": true
+  },
+  "mappings": @mappings@
+}
